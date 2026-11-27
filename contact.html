@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | Swamiraj Ramesh Patil</title>
+  <meta name="description" content="Contact Swamiraj Ramesh Patil, third-year BCA student, using the accessible frontend demonstration contact form.">
+  <meta name="keywords" content="Contact Swamiraj Ramesh Patil, BCA student contact, accessible HTML5 form">
+  <meta name="author" content="Swamiraj Ramesh Patil">
+  <meta property="og:title" content="Contact Me | Swamiraj Ramesh Patil">
+  <meta property="og:description" content="Get in touch with Swamiraj Ramesh Patil regarding web development projects or internship opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/contact.html">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">Swamiraj Ramesh Patil</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <h1>Contact Me</h1>
+      <p class="lead">
+        Use the form below to test the accessible HTML5 contact layout or review my academic details.
+      </p>
+
+      <div class="notice-box" role="note">
+        <p>
+          <strong>Frontend Demonstration Notice:</strong> This contact form is built with pure HTML5 and CSS3 without a backend server. Submitting the form validates your entries in the browser, but messages are not actually sent or stored.
+        </p>
+      </div>
+
+      <div class="two-column-layout">
+        <section aria-labelledby="form-heading">
+          <h2 id="form-heading">Send a Message</h2>
+          <form class="contact-form" action="#" method="get">
+            <fieldset>
+              <legend>Your Contact Details</legend>
+
+              <div class="form-group">
+                <label for="full-name">
+                  Full Name <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full_name"
+                  required
+                  minlength="2"
+                  maxlength="80"
+                  autocomplete="name"
+                  aria-describedby="full-name-hint"
+                >
+                <span class="field-hint" id="full-name-hint">
+                  Required. Enter between 2 and 80 characters.
+                </span>
+              </div>
+
+              <div class="form-group">
+                <label for="email-address">
+                  Email Address <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email-address"
+                  name="email_address"
+                  required
+                  maxlength="120"
+                  autocomplete="email"
+                  aria-describedby="email-hint"
+                >
+                <span class="field-hint" id="email-hint">
+                  Required. Enter a valid email address, such as name@example.com.
+                </span>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your Message</legend>
+
+              <div class="form-group">
+                <label for="subject">
+                  Subject <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  minlength="3"
+                  maxlength="120"
+                  aria-describedby="subject-hint"
+                >
+                <span class="field-hint" id="subject-hint">
+                  Required. Provide a short topic between 3 and 120 characters.
+                </span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">
+                  Message <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  minlength="10"
+                  maxlength="1000"
+                  aria-describedby="message-hint"
+                ></textarea>
+                <span class="field-hint" id="message-hint">
+                  Required. Write between 10 and 1000 characters.
+                </span>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-secondary" type="reset">Clear Form</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="sidebar-card" aria-labelledby="info-heading">
+          <h2 id="info-heading">Academic Information</h2>
+          <address>
+            <strong>Swamiraj Ramesh Patil</strong><br>
+            Bachelor of Computer Applications (BCA)<br>
+            Third Year Student<br>
+            Hirachand Nemchand College of Commerce and Management Studies
+          </address>
+          <p>
+            <strong>Interests:</strong> Web Development, Full-Stack Development, and Data Analytics.
+          </p>
+          <a href="projects.html">View my featured project</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <address>
+          <strong>Swamiraj Ramesh Patil</strong><br>
+          BCA Third Year Student<br>
+          Hirachand Nemchand College of Commerce and Management Studies
+        </address>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 Swamiraj Ramesh Patil. Built with semantic HTML5 and CSS3.</p>
+    </div>
+  </footer>
+</body>
+</html>
