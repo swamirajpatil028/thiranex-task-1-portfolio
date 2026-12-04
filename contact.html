@@ -19,7 +19,22 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-brand" href="index.html">Swamiraj Ramesh Patil</a>
-      <nav aria-label="Primary navigation">
+      <div class="header-controls">
+        <input class="theme-toggle-input" type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+        <label class="theme-toggle-label" for="theme-toggle">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="theme-toggle-text">Dark Mode</span>
+        </label>
+        <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+        <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </label>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="index.html">Home</a></li>
           <li><a class="nav-link" href="about.html">About</a></li>
